@@ -1,0 +1,10 @@
+<Window x:Class="Task2_DbAccessApp.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Task2 - DB Access" Height="450" Width="650">
+    <StackPanel Margin="20">
+        <Button Content="Подключение ×6" Click="RunDB"/>
+        <Button Content="Обновить конфигурацию" Margin="0 10" Click="UpdateCfg"/>
+        <ListBox x:Name="LogBox" Height="350"/>
+    </StackPanel>
+</Window>

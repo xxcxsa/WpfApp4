@@ -1,0 +1,13 @@
+<Window x:Class="Task1_FileAccessApp.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Task1 - File Access" Height="450" Width="650">
+    <Grid Margin="15">
+        <StackPanel Orientation="Horizontal" Margin="0 0 0 10">
+            <Button Content="Запустить 5 записей" Click="StartWriteTasks"/>
+            <Button Content="Очистить файл" Margin="10 0" Click="ClearFile"/>
+            <Button Content="Очистить лог" Click="ClearLog"/>
+        </StackPanel>
+        <ListBox x:Name="LogBox" Height="380"/>
+    </Grid>
+</Window>
